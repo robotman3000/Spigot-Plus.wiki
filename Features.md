@@ -1,4 +1,3 @@
-## Features
 + MultiWorld
 + Inventory Management
 + Gamemode Management
@@ -22,3 +21,5 @@
     - Craftable Chain Armor
     - Treecapitator
     - Minecart Trains (Something like Traincraft and Railcraft)
+
+Note: Many of these features are not yet implemented at all
