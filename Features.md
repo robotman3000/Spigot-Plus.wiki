@@ -18,4 +18,7 @@
     - Atmospheric / Enviromental Sounds (Matmos)
     - Unique step sounds for each block (Presence Footsteps)
     - Noteblock Gui
-        
+    - Helicopter Boats (Based off of the THX Helicopter Mod)
+    - Craftable Chain Armor
+    - Treecapitator
+    - Minecart Trains (Something like Traincraft and Railcraft)
