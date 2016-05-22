@@ -6,7 +6,7 @@
 + Death Messages
 + Server Performance Monitoring
 + Server Scheduler
-+ Plugin Based Mods
++ Mod Inspired Features
     - Minimap
     - Biosphere World Generator (A Modloader Mod from 1.6)
     - Crafting Guide
@@ -21,5 +21,6 @@
     - Craftable Chain Armor
     - Treecapitator
     - Minecart Trains (Something like Traincraft and Railcraft)
+    - Gravity Affected Blocks (Like the Terrafirmacraft mod)
 
 Note: Many of these features are not yet implemented at all
