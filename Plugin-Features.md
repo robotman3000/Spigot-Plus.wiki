@@ -32,5 +32,3 @@ This is the list of current and planned features. Many of these have not been im
     - (**DONE**) Treecapitator
     - Minecart Trains (Something like Traincraft and Railcraft)
     - Gravity Affected Blocks (Like the Terrafirmacraft mod)
-
-Note: Many of these features are not yet implemented at all
